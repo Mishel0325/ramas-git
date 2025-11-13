@@ -5,3 +5,7 @@ main p { color: #333; }
 button { padding: .7rem 1rem; border: none; background: #4caf50; color: #fff; border-radius: .5rem; }
 button:hover { opacity: .9; }
 footer { margin-top: 2rem; font-size: .9rem; color: #777; border-top: 1px solid #e5e5e5; padding-top: 1rem; }
+@media (prefers-color-scheme: dark) {
+  :root { color-scheme: dark; }
+  body { background: #121212; color: #e0e0e0; }
+  header { border-bottom-color: #333; }}
