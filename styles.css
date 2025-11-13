@@ -1,0 +1,7 @@
+:root { color-scheme: light; }
+body { font-family: system-ui, Arial, sans-serif; margin: 2rem; line-height: 1.6; background:#fafafa; }
+header { border-bottom: 2px solid #e5e5e5; margin-bottom: 1.5rem; }
+main p { color: #333; }
+button { padding: .7rem 1rem; border: none; background: #4caf50; color: #fff; border-radius: .5rem; }
+button:hover { opacity: .9; }
+footer { margin-top: 2rem; font-size: .9rem; color: #777; border-top: 1px solid #e5e5e5; padding-top: 1rem; }
